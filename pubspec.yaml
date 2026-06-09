@@ -1,0 +1,27 @@
+﻿name: marrufo_sos
+description: Marrufo Defensa Penal SOS
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^5.2.1
+  url_launcher: ^6.2.4
+  flutter_phone_direct_caller: ^2.1.1
+  shared_preferences: ^2.2.2
+  file_picker: ^8.0.0
+  crypto: ^3.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/audio/
