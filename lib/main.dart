@@ -25,17 +25,17 @@ void main() async {
   } else {
     start = const ActivationScreen();
   }
-  runApp(MarrufoSosApp(home: start));
+  runApp(LexRocaApp(home: start));
 }
 
-class MarrufoSosApp extends StatelessWidget {
+class LexRocaApp extends StatelessWidget {
   final Widget home;
-  const MarrufoSosApp({super.key, required this.home});
+  const LexRocaApp({super.key, required this.home});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-      title: 'Marrufo SOS',
+      title: 'LexRoca',
       debugShowCheckedModeBanner: false,
       theme: ThemeData.dark().copyWith(
         scaffoldBackgroundColor: Colors.black,
@@ -61,11 +61,11 @@ class _ActivationScreenState extends State<ActivationScreen> {
   late SharedPreferences _prefs;
 
   final Map<String, DateTime> _licenses = {
-    'LEXROCA-2025-001': DateTime(2025, 12, 31),
-    'LEXROCA-2025-002': DateTime(2025, 12, 31),
-    'LEXROCA-2025-003': DateTime(2025, 12, 31),
-    'LEXROCA-2025-004': DateTime(2025, 12, 31),
-    'LEXROCA-2025-005': DateTime(2025, 12, 31),
+    'LEXROCA-2025-001': DateTime(2026, 12, 31),
+    'LEXROCA-2025-002': DateTime(2026, 12, 31),
+    'LEXROCA-2025-003': DateTime(2026, 12, 31),
+    'LEXROCA-2025-004': DateTime(2026, 12, 31),
+    'LEXROCA-2025-005': DateTime(2026, 12, 31),
     'LEXROCA-ANGEL-VIP': DateTime(2099, 12, 31),
   };
 
@@ -289,7 +289,7 @@ class _HomeScreenState extends State<HomeScreen> with SingleTickerProviderStateM
       if (_customAudioPath.isNotEmpty && File(_customAudioPath).existsSync()) {
         await _audio.play(DeviceFileSource(_customAudioPath));
       } else {
-        await _audio.play(AssetSource('audio/marrufo_sos.mp3'));
+        await _audio.play(AssetSource('audio/lexroca.mp3'));
       }
     } catch (e) {
       debugPrint('Error playing audio: $e');

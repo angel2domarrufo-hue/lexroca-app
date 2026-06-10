@@ -16,7 +16,7 @@ LexRoca es una aplicación Flutter diseñada para enviar alertas SOS legales con
 
 ### Características principales
 
-- Reproducción de audio SOS integrada (`marrufo_sos.mp3`)
+- Reproducción de audio SOS integrada (`lexroca.mp3`)
 - Envío de mensajes por WhatsApp con texto predefinido
 - Llamada directa al abogado configurado
 - Configuración de contraseña y datos de contacto

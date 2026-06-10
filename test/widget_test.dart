@@ -8,12 +8,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 
-import 'package:marrufo_sos/main.dart';
+import 'package:lexroca/main.dart';
 
 void main() {
   testWidgets('Counter increments smoke test', (WidgetTester tester) async {
     // Build our app and trigger a frame.
-    await tester.pumpWidget(const MyApp());
+    await tester.pumpWidget(const LexRocaApp(home: ActivationScreen()));
 
     // Verify that our counter starts at 0.
     expect(find.text('0'), findsOneWidget);
